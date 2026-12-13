@@ -25,8 +25,15 @@ in
 
   home.username = "ausr";
   home.homeDirectory = "/home/ausr";
-  programs.git.enable = true;
   home.stateVersion = "26.05";
+
+  programs.git = {
+    enable = true;
+    settings.user = {
+      name = "Angel Contreras";
+      email = "85417029+Adrendvat@users.noreply.github.com"
+    };
+  };
 
   services.poweralertd.enable = true;
 

@@ -1,0 +1,5 @@
+window-decoration = false
+font-family = Hack Nerd Font Mono
+
+theme = Gruvbox Dark
+window-theme = ghostty

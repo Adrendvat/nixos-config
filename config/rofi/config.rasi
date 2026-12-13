@@ -1,0 +1,5 @@
+@theme "/home/ausr/.local/share/rofi/themes/rounded-orange-dark.rasi"
+
+configuration {
+    show-icons: true;
+}

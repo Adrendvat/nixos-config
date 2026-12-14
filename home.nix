@@ -31,7 +31,7 @@ in
     enable = true;
     settings.user = {
       name = "Angel Contreras";
-      email = "85417029+Adrendvat@users.noreply.github.com"
+      email = "85417029+Adrendvat@users.noreply.github.com";
     };
   };
 

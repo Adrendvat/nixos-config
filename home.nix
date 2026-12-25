@@ -54,6 +54,7 @@ in
       la = "ls -a";
       ll = "ls -l";
       upd = "sudo nixos-rebuild switch --flake ~/nixosDotfiles#nacht";
+      lgit = "lazygit";
     };
    initContent  =''
       bindkey "^R" history-incremental-search-backward

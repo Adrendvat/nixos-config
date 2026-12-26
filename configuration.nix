@@ -91,13 +91,13 @@
   # Allow keyboards to be configured through a web browser
   services.udev.extraRules = ''
     
-    # tk75 keyboard web configuration 
+    # Allow tk75 keyboard web configuration 
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="504e", GROUP="keyboard" 
     
-    # ace75 keyboard web configuration
+    # Allow ace75 keyboard web configuration
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3837", ATTRS{idProduct}=="303c", GROUP="keyboard"
 
-    # agar keyboard web configuration
+    # Allow agar keyboard web configuration
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="9d5b", ATTRS{idProduct}=="2502", GROUP="keyboard"
    '';
 

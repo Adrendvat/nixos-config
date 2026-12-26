@@ -96,6 +96,9 @@
     
     # ace75 keyboard web configuration
     KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3837", ATTRS{idProduct}=="303c", GROUP="keyboard"
+
+    # agar keyboard web configuration
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="9d5b", ATTRS{idProduct}=="2502", GROUP="keyboard"
    '';
 
   # Allow machine to show up in localsend for other people

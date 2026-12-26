@@ -88,11 +88,14 @@
     ];
   };
 
-  # Allow (1) tk75 keyboard web configuration and allow (2) ace75 keyboard web configuration
-  # disconnect and reconnect keyboard and use a chromium based browser
+  # Allow keyboards to be configured through a web browser
   services.udev.extraRules = ''
-    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="504e", MODE="0660", GROUP="keyboard", TAG+="uaccess"
-    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3837", ATTRS{idProduct}=="303c", MODE="0660", GROUP="keyboard", TAG+="uaccess"
+    
+    # tk75 keyboard web configuration 
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="504e", GROUP="keyboard" 
+    
+    # ace75 keyboard web configuration
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3837", ATTRS{idProduct}=="303c", GROUP="keyboard"
    '';
 
   # Allow machine to show up in localsend for other people
